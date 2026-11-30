@@ -1,4 +1,4 @@
-# Семинар 6
+# Семинар 2
 
 ## Данные
 Данные хранятся по ссылке: https://disk.yandex.ru/d/XgkcHrdkEn8yIw
